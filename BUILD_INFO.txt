@@ -1,0 +1,18 @@
+project=FRX Universal Kernel
+device=chopin (POCO X3 GT / Redmi Note 10 Pro 5G)
+soc=MediaTek Dimensity 1100 (MT6893)
+arch=arm64
+upstream_repo=https://github.com/seriaTvT/kernel_mt6893
+upstream_commit=bad4c12c509245c807837f9b1b909edc31d9c7af
+local_branch=frx/universal-chopin
+local_commit=1569dd2a3f3d373ffda2ea4e8b615a04368bc6b9
+kernel_version=4.14.357-openela
+kernel_release_universal=4.14.357-openela-FRX-Universal
+toolchain=Proton clang version 15.0.0 (7bb8553f14a4deef7703377dcac9de6a5ccad382)
+make_flags=ARCH=arm64 CC="ccache clang" LLVM=1 LLVM_IAS=1 CROSS_COMPILE=aarch64-linux-gnu- CROSS_COMPILE_ARM32=arm-linux-gnueabi-
+anykernel3_upstream=osm0sis/AnyKernel3 (41f04bdb4ee30a44e429c2c1131d5e8bb32b15f1)
+variants_built=baseline,universal,universal-root
+bakasu_commit=ed3c98302882e9e47b03e71586962d9dd4d151ec
+susfs_version=v2.4.0
+reference_rom_status=REFERENCE_ROM_REQUIRED
+final_status=TEST_CANDIDATE_READY / BUILD_SUCCESS_RUNTIME_NOT_RUN
